@@ -40,4 +40,5 @@
 ## **Goal**
 * Find the killer and proofs to incriminate him or her (Knife, Video and Report).
 * Make the killer confess (Ask him or her about the knife). 
-You can win with either way. 
+
+You can win either way. 
