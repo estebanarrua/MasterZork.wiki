@@ -12,9 +12,32 @@
 
  ---------------------------     ---------------------------
 |                   |       |   |          |     |          |
-|                   |       |   | Bedroom  |     | Bedroom  |
-|     Reception     |  Bar  |   |          | Hall|          |
-|                   |       |   |----------|     |----------|
-|                   |       |   | Bathroom |     | Bathroom |
+|                   |       |   | Bedroom  \     \ Bedroom  |
+|     Reception     \  Bar  |   |          | Hall|          |
+|                   |       |   |-----\----|     |----\-----|
+|             <>    |       |   | Bathroom | <>  | Bathroom |
  ---------------------------     ---------------------------
 
+\  -> Exits.
+<> -> Stairs.
+
+## **Commands**
+* **LOOK**: Shows the description of the current room and what items and who are there.
+* **LOOK + __item__**: Shows the description of the __item__ and what items are inside it, if is a container.
+* **LOOK + __person__**: Shows the description of the __person__ and the items he or she has.
+* **GO + __direction__**:Go to the room in the __direction__ of the current room if it has an exit in that __direction__. Shows your current room. 
+* **TAKE + __item__**: Add __item__ to your inventory if there is a __item__ in the current room. The __item__ will no longer be in the room.
+* **TAKE + __item1__ from __item2__**: Add __item1__ to your inventory if there is a __item1__ in __item2__. The __item1__ will no longer be in the __item2__. The __item2__ must be in the current room or in your inventory.
+* **DROP + __item__**: Add __item__ in the current room if there is a __item__ in your inventory. The __item__ will no longer be in your inventory.
+* **DROP + __item1__ into __item2__**: Add the __item1__ into __item2__ if there is a __item1__ in your inventory. The __item1__ will no longer be in your inventory. The __item2__ must be in the current room or in your inventory.
+* **ASK __person__**: Shows a statement of __person__ if the __person__ is in the current room. 
+* **ASK __person__ for __something__**: Shows a statement of __person__ about __something__ if the __person__ knows something about it. The __person__ must be in the current room.
+* **PAY __person__ for __item__**: Change the __item__ for money. The __person__ must be in the current room and have the __item__. You must have an item with name money. 
+* **ARREST + __person__**: When you know who the killer is and have all the proofs. You can arrest __person__. The __person__ must be in the current room. 
+* **EXIT**: Exit from the game. 
+
+
+## **Goal**
+* Find the killer and proofs to incriminate him or her (Knife, Video and Report).
+* Make the killer confess (Ask him or her about the knife). 
+You can win with either way. 
