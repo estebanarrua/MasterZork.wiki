@@ -2,13 +2,13 @@
 
 ## **Description**
 * This game is a version of the traditional Zork game.
-* In this game you are a police detective and you are at a hotel where there was a murder. 
-* Your goal is find the killer and the reason of the murder. 
+* In this game you are a police detective in a hotel, where there was a murder. 
+* Your goal is to find the killer and proof to incriminate him. 
 
 ## **Rooms**
 * You are in a hotel with two floors. 
-* In the down floor there is a bar and the reception. 
-* In the up floor there are two bedrooms, with a bathroom each. 
+* In the bottom floor there is a bar and the reception. 
+* In the upper floor there are two rooms, with a bathroom and a bedroom each. 
 
  ---------------------------     ---------------------------
 |                   |       |   |          |     |          |
@@ -17,5 +17,4 @@
 |                   |       |   |----------|     |----------|
 |                   |       |   | Bathroom |     | Bathroom |
  ---------------------------     ---------------------------
-
 
